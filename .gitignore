@@ -1,0 +1,14 @@
+# Build output
+build/
+output/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+# Debug and temporary files
+*.log
