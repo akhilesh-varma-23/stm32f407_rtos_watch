@@ -51,6 +51,7 @@
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+extern UART_HandleTypeDef handle;
 
 /* USER CODE END 0 */
 
@@ -215,3 +216,12 @@ void OTG_FS_IRQHandler(void)
 /* USER CODE BEGIN 1 */
 
 /* USER CODE END 1 */
+
+
+/**
+  * @brief This function handles UART Tx and Rx interrupt.
+  */
+void USART2_IRQHandler(void)
+{
+    HAL_UART_IRQHandler(&handle);
+}
